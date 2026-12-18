@@ -1,0 +1,135 @@
+@import "nullstyle.css";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 50%, #1a1a3e 0%, #0a0a1a 60%, #000 100%);
+}
+
+.space {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 3px;
+  background: transparent;
+  box-shadow: 80px 40px 1px #fff, 250px 120px 1px #fff, 420px 60px 1px #ffe9a8, 610px 180px 1px #fff, 850px 90px 2px #a8d8ff, 1100px 150px 1px #fff, 1350px 70px 1px #fff, 1600px 200px 1px #ffe9a8, 1800px 100px 1px #fff, 200px 300px 1px #fff, 700px 260px 1px #a8d8ff, 1250px 320px 1px #fff, 300px 500px 2px #fff, 900px 450px 1px #fff, 1500px 550px 1px #a8d8ff, 1700px 400px 1px #fff;
+  animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.sun {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff700 0%, #ffaa00 60%, #ff5500 100%);
+  box-shadow: 0 0 40px 15px rgba(255, 170, 0, 0.6);
+  transform: translate(-50%, -50%);
+  transition: transform 0.5s;
+}
+
+.sun:hover {
+  transform: translate(-50%, -50%) scale(1.15);
+}
+
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.orbit--1 {
+  width: 220px;
+  height: 220px;
+  animation: spin 6s linear infinite;
+}
+
+.orbit--2 {
+  width: 340px;
+  height: 340px;
+  animation: spin 10s linear infinite;
+}
+
+.orbit--3 {
+  width: 460px;
+  height: 460px;
+  animation: spin 14s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+.planet {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.planet:hover {
+  transform: translateX(-50%) scale(1.3) !important;
+  box-shadow: 0 0 25px #fff;
+}
+
+.planet--1 {
+  width: 24px;
+  height: 24px;
+  background: #b0b0b0;
+  box-shadow: 0 0 8px #fff;
+}
+
+.planet--2 {
+  width: 34px;
+  height: 34px;
+  background: #ffcc66;
+  box-shadow: 0 0 10px #ffcc66;
+}
+
+.planet--3 {
+  width: 42px;
+  height: 42px;
+  background: radial-gradient(circle at 30% 30%, #6ec6ff, #1e5799);
+  box-shadow: 0 0 12px #6ec6ff;
+}
+
+.planet {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+/*# sourceMappingURL=style.css.map */
